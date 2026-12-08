@@ -1,0 +1,2041 @@
+{
+ "config": {
+  "chunk": 262144,
+  "file": 16777216,
+  "seeds": [
+   [
+    "origin",
+    "us-east",
+    40
+   ],
+   [
+    "fra",
+    "eu-central",
+    20
+   ],
+   [
+    "sgp",
+    "ap-southeast",
+    20
+   ],
+   [
+    "sto",
+    "eu-north",
+    20
+   ]
+  ],
+  "clients": [
+   [
+    "msk",
+    "ru-central"
+   ],
+   [
+    "arn",
+    "eu-north"
+   ],
+   [
+    "dub",
+    "eu-west"
+   ],
+   [
+    "mum",
+    "ap-south"
+   ],
+   [
+    "tok",
+    "ap-northeast"
+   ]
+  ],
+  "client_mbps": 20,
+  "trap_mbps": 4,
+  "trials": 3
+ },
+ "results": {
+  "fair/single": {
+   "summary": {
+    "median_s": 16.73,
+    "p90_s": 17.05,
+    "max_s": 17.06,
+    "failed": 0,
+    "rtt_per_byte_ms": 136.0,
+    "share": {
+     "origin": 1.0
+    }
+   },
+   "runs": [
+    [
+     {
+      "client": "msk",
+      "ok": true,
+      "seconds": 16.73,
+      "sources": {
+       "origin": 64
+      }
+     },
+     {
+      "client": "arn",
+      "ok": true,
+      "seconds": 16.45,
+      "sources": {
+       "origin": 64
+      }
+     },
+     {
+      "client": "dub",
+      "ok": true,
+      "seconds": 16.01,
+      "sources": {
+       "origin": 64
+      }
+     },
+     {
+      "client": "mum",
+      "ok": true,
+      "seconds": 17.06,
+      "sources": {
+       "origin": 64
+      }
+     },
+     {
+      "client": "tok",
+      "ok": true,
+      "seconds": 16.92,
+      "sources": {
+       "origin": 64
+      }
+     }
+    ],
+    [
+     {
+      "client": "msk",
+      "ok": true,
+      "seconds": 16.73,
+      "sources": {
+       "origin": 64
+      }
+     },
+     {
+      "client": "arn",
+      "ok": true,
+      "seconds": 16.49,
+      "sources": {
+       "origin": 64
+      }
+     },
+     {
+      "client": "dub",
+      "ok": true,
+      "seconds": 16.18,
+      "sources": {
+       "origin": 64
+      }
+     },
+     {
+      "client": "mum",
+      "ok": true,
+      "seconds": 17.05,
+      "sources": {
+       "origin": 64
+      }
+     },
+     {
+      "client": "tok",
+      "ok": true,
+      "seconds": 16.92,
+      "sources": {
+       "origin": 64
+      }
+     }
+    ],
+    [
+     {
+      "client": "msk",
+      "ok": true,
+      "seconds": 16.71,
+      "sources": {
+       "origin": 64
+      }
+     },
+     {
+      "client": "arn",
+      "ok": true,
+      "seconds": 16.4,
+      "sources": {
+       "origin": 64
+      }
+     },
+     {
+      "client": "dub",
+      "ok": true,
+      "seconds": 16.07,
+      "sources": {
+       "origin": 64
+      }
+     },
+     {
+      "client": "mum",
+      "ok": true,
+      "seconds": 17.05,
+      "sources": {
+       "origin": 64
+      }
+     },
+     {
+      "client": "tok",
+      "ok": true,
+      "seconds": 16.92,
+      "sources": {
+       "origin": 64
+      }
+     }
+    ]
+   ]
+  },
+  "fair/random": {
+   "summary": {
+    "median_s": 8.93,
+    "p90_s": 9.51,
+    "max_s": 9.59,
+    "failed": 0,
+    "rtt_per_byte_ms": 95.2,
+    "share": {
+     "sgp": 0.259,
+     "origin": 0.252,
+     "fra": 0.251,
+     "sto": 0.237
+    }
+   },
+   "runs": [
+    [
+     {
+      "client": "msk",
+      "ok": true,
+      "seconds": 9.15,
+      "sources": {
+       "sto": 20,
+       "fra": 16,
+       "sgp": 15,
+       "origin": 13
+      }
+     },
+     {
+      "client": "arn",
+      "ok": true,
+      "seconds": 9.55,
+      "sources": {
+       "sgp": 21,
+       "origin": 17,
+       "sto": 16,
+       "fra": 10
+      }
+     },
+     {
+      "client": "dub",
+      "ok": true,
+      "seconds": 9.2,
+      "sources": {
+       "origin": 20,
+       "fra": 18,
+       "sgp": 17,
+       "sto": 9
+      }
+     },
+     {
+      "client": "mum",
+      "ok": true,
+      "seconds": 9.51,
+      "sources": {
+       "sgp": 18,
+       "origin": 17,
+       "sto": 15,
+       "fra": 14
+      }
+     },
+     {
+      "client": "tok",
+      "ok": true,
+      "seconds": 9.59,
+      "sources": {
+       "sgp": 18,
+       "fra": 17,
+       "sto": 16,
+       "origin": 13
+      }
+     }
+    ],
+    [
+     {
+      "client": "msk",
+      "ok": true,
+      "seconds": 8.91,
+      "sources": {
+       "fra": 22,
+       "sgp": 17,
+       "sto": 16,
+       "origin": 9
+      }
+     },
+     {
+      "client": "arn",
+      "ok": true,
+      "seconds": 8.57,
+      "sources": {
+       "origin": 19,
+       "sgp": 18,
+       "sto": 14,
+       "fra": 13
+      }
+     },
+     {
+      "client": "dub",
+      "ok": true,
+      "seconds": 8.11,
+      "sources": {
+       "origin": 20,
+       "fra": 17,
+       "sgp": 14,
+       "sto": 13
+      }
+     },
+     {
+      "client": "mum",
+      "ok": true,
+      "seconds": 8.37,
+      "sources": {
+       "sto": 17,
+       "origin": 17,
+       "sgp": 17,
+       "fra": 13
+      }
+     },
+     {
+      "client": "tok",
+      "ok": true,
+      "seconds": 8.75,
+      "sources": {
+       "fra": 17,
+       "sgp": 17,
+       "sto": 16,
+       "origin": 14
+      }
+     }
+    ],
+    [
+     {
+      "client": "msk",
+      "ok": true,
+      "seconds": 8.4,
+      "sources": {
+       "origin": 19,
+       "fra": 18,
+       "sgp": 17,
+       "sto": 10
+      }
+     },
+     {
+      "client": "arn",
+      "ok": true,
+      "seconds": 8.53,
+      "sources": {
+       "origin": 18,
+       "sto": 17,
+       "fra": 15,
+       "sgp": 14
+      }
+     },
+     {
+      "client": "dub",
+      "ok": true,
+      "seconds": 9.02,
+      "sources": {
+       "fra": 22,
+       "sgp": 16,
+       "origin": 13,
+       "sto": 13
+      }
+     },
+     {
+      "client": "mum",
+      "ok": true,
+      "seconds": 8.97,
+      "sources": {
+       "sgp": 20,
+       "origin": 16,
+       "sto": 14,
+       "fra": 14
+      }
+     },
+     {
+      "client": "tok",
+      "ok": true,
+      "seconds": 8.93,
+      "sources": {
+       "sto": 22,
+       "origin": 17,
+       "fra": 15,
+       "sgp": 10
+      }
+     }
+    ]
+   ]
+  },
+  "fair/nearest": {
+   "summary": {
+    "median_s": 7.17,
+    "p90_s": 7.35,
+    "max_s": 21.31,
+    "failed": 0,
+    "rtt_per_byte_ms": 82.6,
+    "share": {
+     "origin": 0.365,
+     "sto": 0.214,
+     "fra": 0.21,
+     "sgp": 0.207,
+     "dub": 0.003,
+     "arn": 0.001
+    }
+   },
+   "runs": [
+    [
+     {
+      "client": "msk",
+      "ok": true,
+      "seconds": 21.31,
+      "sources": {
+       "origin": 24,
+       "sto": 20,
+       "fra": 13,
+       "sgp": 6,
+       "arn": 1
+      }
+     },
+     {
+      "client": "arn",
+      "ok": true,
+      "seconds": 6.89,
+      "sources": {
+       "origin": 26,
+       "sto": 22,
+       "fra": 14,
+       "sgp": 2
+      }
+     },
+     {
+      "client": "dub",
+      "ok": true,
+      "seconds": 6.95,
+      "sources": {
+       "origin": 26,
+       "fra": 25,
+       "sto": 13
+      }
+     },
+     {
+      "client": "mum",
+      "ok": true,
+      "seconds": 7.28,
+      "sources": {
+       "sgp": 34,
+       "origin": 14,
+       "fra": 9,
+       "sto": 7
+      }
+     },
+     {
+      "client": "tok",
+      "ok": true,
+      "seconds": 7.17,
+      "sources": {
+       "origin": 26,
+       "sgp": 25,
+       "sto": 7,
+       "fra": 6
+      }
+     }
+    ],
+    [
+     {
+      "client": "msk",
+      "ok": true,
+      "seconds": 7.31,
+      "sources": {
+       "origin": 25,
+       "fra": 18,
+       "sto": 16,
+       "sgp": 5
+      }
+     },
+     {
+      "client": "arn",
+      "ok": true,
+      "seconds": 7.03,
+      "sources": {
+       "sto": 25,
+       "origin": 19,
+       "fra": 15,
+       "sgp": 5
+      }
+     },
+     {
+      "client": "dub",
+      "ok": true,
+      "seconds": 6.97,
+      "sources": {
+       "origin": 37,
+       "fra": 18,
+       "sto": 8,
+       "sgp": 1
+      }
+     },
+     {
+      "client": "mum",
+      "ok": true,
+      "seconds": 7.24,
+      "sources": {
+       "sgp": 30,
+       "origin": 16,
+       "fra": 9,
+       "sto": 9
+      }
+     },
+     {
+      "client": "tok",
+      "ok": true,
+      "seconds": 7.12,
+      "sources": {
+       "sgp": 25,
+       "origin": 23,
+       "sto": 10,
+       "fra": 6
+      }
+     }
+    ],
+    [
+     {
+      "client": "msk",
+      "ok": true,
+      "seconds": 7.35,
+      "sources": {
+       "sto": 20,
+       "origin": 20,
+       "fra": 17,
+       "sgp": 7
+      }
+     },
+     {
+      "client": "arn",
+      "ok": true,
+      "seconds": 6.91,
+      "sources": {
+       "origin": 23,
+       "sto": 22,
+       "fra": 17,
+       "sgp": 2
+      }
+     },
+     {
+      "client": "dub",
+      "ok": true,
+      "seconds": 6.46,
+      "sources": {
+       "origin": 34,
+       "fra": 16,
+       "sto": 12,
+       "sgp": 2
+      }
+     },
+     {
+      "client": "mum",
+      "ok": true,
+      "seconds": 7.39,
+      "sources": {
+       "sgp": 33,
+       "fra": 12,
+       "origin": 12,
+       "sto": 4,
+       "dub": 3
+      }
+     },
+     {
+      "client": "tok",
+      "ok": true,
+      "seconds": 7.17,
+      "sources": {
+       "origin": 25,
+       "sgp": 22,
+       "sto": 10,
+       "fra": 7
+      }
+     }
+    ]
+   ]
+  },
+  "trap/single": {
+   "summary": {
+    "median_s": 16.73,
+    "p90_s": 17.04,
+    "max_s": 17.06,
+    "failed": 0,
+    "rtt_per_byte_ms": 136.0,
+    "share": {
+     "origin": 1.0
+    }
+   },
+   "runs": [
+    [
+     {
+      "client": "msk",
+      "ok": true,
+      "seconds": 16.72,
+      "sources": {
+       "origin": 64
+      }
+     },
+     {
+      "client": "arn",
+      "ok": true,
+      "seconds": 16.41,
+      "sources": {
+       "origin": 64
+      }
+     },
+     {
+      "client": "dub",
+      "ok": true,
+      "seconds": 16.02,
+      "sources": {
+       "origin": 64
+      }
+     },
+     {
+      "client": "mum",
+      "ok": true,
+      "seconds": 17.06,
+      "sources": {
+       "origin": 64
+      }
+     },
+     {
+      "client": "tok",
+      "ok": true,
+      "seconds": 16.95,
+      "sources": {
+       "origin": 64
+      }
+     }
+    ],
+    [
+     {
+      "client": "msk",
+      "ok": true,
+      "seconds": 16.73,
+      "sources": {
+       "origin": 64
+      }
+     },
+     {
+      "client": "arn",
+      "ok": true,
+      "seconds": 16.42,
+      "sources": {
+       "origin": 64
+      }
+     },
+     {
+      "client": "dub",
+      "ok": true,
+      "seconds": 16.06,
+      "sources": {
+       "origin": 64
+      }
+     },
+     {
+      "client": "mum",
+      "ok": true,
+      "seconds": 17.05,
+      "sources": {
+       "origin": 64
+      }
+     },
+     {
+      "client": "tok",
+      "ok": true,
+      "seconds": 16.91,
+      "sources": {
+       "origin": 64
+      }
+     }
+    ],
+    [
+     {
+      "client": "msk",
+      "ok": true,
+      "seconds": 16.73,
+      "sources": {
+       "origin": 64
+      }
+     },
+     {
+      "client": "arn",
+      "ok": true,
+      "seconds": 16.49,
+      "sources": {
+       "origin": 64
+      }
+     },
+     {
+      "client": "dub",
+      "ok": true,
+      "seconds": 16.07,
+      "sources": {
+       "origin": 64
+      }
+     },
+     {
+      "client": "mum",
+      "ok": true,
+      "seconds": 17.04,
+      "sources": {
+       "origin": 64
+      }
+     },
+     {
+      "client": "tok",
+      "ok": true,
+      "seconds": 16.93,
+      "sources": {
+       "origin": 64
+      }
+     }
+    ]
+   ]
+  },
+  "trap/random": {
+   "summary": {
+    "median_s": 40.12,
+    "p90_s": 43.18,
+    "max_s": 45.96,
+    "failed": 0,
+    "rtt_per_byte_ms": 94.8,
+    "share": {
+     "sgp": 0.255,
+     "origin": 0.253,
+     "sto": 0.25,
+     "fra": 0.24,
+     "msk": 0.002
+    }
+   },
+   "runs": [
+    [
+     {
+      "client": "msk",
+      "ok": true,
+      "seconds": 40.12,
+      "sources": {
+       "sto": 20,
+       "fra": 16,
+       "sgp": 15,
+       "origin": 13
+      }
+     },
+     {
+      "client": "arn",
+      "ok": true,
+      "seconds": 38.93,
+      "sources": {
+       "sgp": 21,
+       "origin": 17,
+       "sto": 16,
+       "fra": 10
+      }
+     },
+     {
+      "client": "dub",
+      "ok": true,
+      "seconds": 34.71,
+      "sources": {
+       "origin": 20,
+       "fra": 18,
+       "sgp": 17,
+       "sto": 9
+      }
+     },
+     {
+      "client": "mum",
+      "ok": true,
+      "seconds": 38.66,
+      "sources": {
+       "origin": 18,
+       "sgp": 17,
+       "sto": 15,
+       "fra": 14
+      }
+     },
+     {
+      "client": "tok",
+      "ok": true,
+      "seconds": 39.05,
+      "sources": {
+       "sgp": 18,
+       "fra": 17,
+       "sto": 16,
+       "origin": 13
+      }
+     }
+    ],
+    [
+     {
+      "client": "msk",
+      "ok": true,
+      "seconds": 40.42,
+      "sources": {
+       "fra": 22,
+       "sto": 17,
+       "sgp": 16,
+       "origin": 9
+      }
+     },
+     {
+      "client": "arn",
+      "ok": true,
+      "seconds": 39.43,
+      "sources": {
+       "origin": 19,
+       "sgp": 18,
+       "sto": 14,
+       "fra": 13
+      }
+     },
+     {
+      "client": "dub",
+      "ok": true,
+      "seconds": 38.82,
+      "sources": {
+       "origin": 20,
+       "fra": 17,
+       "sgp": 14,
+       "sto": 13
+      }
+     },
+     {
+      "client": "mum",
+      "ok": true,
+      "seconds": 40.68,
+      "sources": {
+       "sgp": 19,
+       "sto": 17,
+       "origin": 16,
+       "fra": 12
+      }
+     },
+     {
+      "client": "tok",
+      "ok": true,
+      "seconds": 40.53,
+      "sources": {
+       "fra": 17,
+       "sgp": 17,
+       "sto": 16,
+       "origin": 14
+      }
+     }
+    ],
+    [
+     {
+      "client": "msk",
+      "ok": true,
+      "seconds": 37.77,
+      "sources": {
+       "origin": 21,
+       "fra": 17,
+       "sgp": 14,
+       "sto": 12
+      }
+     },
+     {
+      "client": "arn",
+      "ok": true,
+      "seconds": 43.18,
+      "sources": {
+       "origin": 18,
+       "sto": 17,
+       "fra": 15,
+       "sgp": 14
+      }
+     },
+     {
+      "client": "dub",
+      "ok": true,
+      "seconds": 45.96,
+      "sources": {
+       "sto": 23,
+       "sgp": 15,
+       "origin": 13,
+       "fra": 13
+      }
+     },
+     {
+      "client": "mum",
+      "ok": true,
+      "seconds": 40.15,
+      "sources": {
+       "sgp": 20,
+       "origin": 16,
+       "fra": 14,
+       "sto": 14
+      }
+     },
+     {
+      "client": "tok",
+      "ok": true,
+      "seconds": 45.83,
+      "sources": {
+       "sto": 21,
+       "origin": 16,
+       "fra": 15,
+       "sgp": 10,
+       "msk": 2
+      }
+     }
+    ]
+   ]
+  },
+  "trap/nearest": {
+   "summary": {
+    "median_s": 13.4,
+    "p90_s": 14.61,
+    "max_s": 14.89,
+    "failed": 0,
+    "rtt_per_byte_ms": 82.3,
+    "share": {
+     "origin": 0.406,
+     "fra": 0.303,
+     "sgp": 0.202,
+     "sto": 0.078,
+     "mum": 0.01
+    }
+   },
+   "runs": [
+    [
+     {
+      "client": "msk",
+      "ok": true,
+      "seconds": 13.8,
+      "sources": {
+       "fra": 42,
+       "origin": 16,
+       "sto": 6
+      }
+     },
+     {
+      "client": "arn",
+      "ok": true,
+      "seconds": 13.66,
+      "sources": {
+       "fra": 28,
+       "origin": 28,
+       "sto": 8
+      }
+     },
+     {
+      "client": "dub",
+      "ok": true,
+      "seconds": 13.14,
+      "sources": {
+       "origin": 43,
+       "fra": 15,
+       "sto": 6
+      }
+     },
+     {
+      "client": "mum",
+      "ok": true,
+      "seconds": 13.26,
+      "sources": {
+       "sgp": 34,
+       "origin": 15,
+       "fra": 12,
+       "sto": 3
+      }
+     },
+     {
+      "client": "tok",
+      "ok": true,
+      "seconds": 13.4,
+      "sources": {
+       "sgp": 30,
+       "origin": 27,
+       "fra": 4,
+       "sto": 3
+      }
+     }
+    ],
+    [
+     {
+      "client": "msk",
+      "ok": true,
+      "seconds": 11.93,
+      "sources": {
+       "fra": 28,
+       "origin": 23,
+       "sto": 6,
+       "mum": 6,
+       "sgp": 1
+      }
+     },
+     {
+      "client": "arn",
+      "ok": true,
+      "seconds": 10.97,
+      "sources": {
+       "fra": 27,
+       "origin": 25,
+       "sto": 8,
+       "mum": 4
+      }
+     },
+     {
+      "client": "dub",
+      "ok": true,
+      "seconds": 11.09,
+      "sources": {
+       "origin": 36,
+       "fra": 23,
+       "sto": 5
+      }
+     },
+     {
+      "client": "mum",
+      "ok": true,
+      "seconds": 7.41,
+      "sources": {
+       "sgp": 49,
+       "origin": 8,
+       "fra": 7
+      }
+     },
+     {
+      "client": "tok",
+      "ok": true,
+      "seconds": 9.49,
+      "sources": {
+       "origin": 36,
+       "sgp": 18,
+       "fra": 8,
+       "sto": 2
+      }
+     }
+    ],
+    [
+     {
+      "client": "msk",
+      "ok": true,
+      "seconds": 14.34,
+      "sources": {
+       "fra": 39,
+       "origin": 17,
+       "sto": 7,
+       "sgp": 1
+      }
+     },
+     {
+      "client": "arn",
+      "ok": true,
+      "seconds": 14.89,
+      "sources": {
+       "origin": 29,
+       "fra": 27,
+       "sto": 8
+      }
+     },
+     {
+      "client": "dub",
+      "ok": true,
+      "seconds": 14.73,
+      "sources": {
+       "origin": 40,
+       "fra": 18,
+       "sto": 6
+      }
+     },
+     {
+      "client": "mum",
+      "ok": true,
+      "seconds": 14.47,
+      "sources": {
+       "sgp": 35,
+       "origin": 16,
+       "fra": 9,
+       "sto": 4
+      }
+     },
+     {
+      "client": "tok",
+      "ok": true,
+      "seconds": 14.61,
+      "sources": {
+       "origin": 31,
+       "sgp": 26,
+       "fra": 4,
+       "sto": 3
+      }
+     }
+    ]
+   ]
+  },
+  "failure/random": {
+   "summary": {
+    "median_s": 11.72,
+    "p90_s": 12.2,
+    "max_s": 12.63,
+    "failed": 0,
+    "rtt_per_byte_ms": 103.6,
+    "share": {
+     "sgp": 0.339,
+     "origin": 0.325,
+     "sto": 0.321,
+     "fra": 0.016
+    }
+   },
+   "runs": [
+    [
+     {
+      "client": "msk",
+      "ok": true,
+      "seconds": 11.84,
+      "sources": {
+       "sto": 23,
+       "sgp": 22,
+       "origin": 19
+      }
+     },
+     {
+      "client": "arn",
+      "ok": true,
+      "seconds": 11.91,
+      "sources": {
+       "sgp": 22,
+       "sto": 19,
+       "origin": 19,
+       "fra": 4
+      }
+     },
+     {
+      "client": "dub",
+      "ok": true,
+      "seconds": 11.72,
+      "sources": {
+       "sgp": 25,
+       "origin": 24,
+       "sto": 14,
+       "fra": 1
+      }
+     },
+     {
+      "client": "mum",
+      "ok": true,
+      "seconds": 11.88,
+      "sources": {
+       "sto": 22,
+       "sgp": 21,
+       "origin": 21
+      }
+     },
+     {
+      "client": "tok",
+      "ok": true,
+      "seconds": 12.01,
+      "sources": {
+       "sto": 23,
+       "sgp": 22,
+       "origin": 19
+      }
+     }
+    ],
+    [
+     {
+      "client": "msk",
+      "ok": true,
+      "seconds": 11.53,
+      "sources": {
+       "sgp": 23,
+       "sto": 22,
+       "origin": 17,
+       "fra": 2
+      }
+     },
+     {
+      "client": "arn",
+      "ok": true,
+      "seconds": 12.46,
+      "sources": {
+       "sgp": 25,
+       "origin": 21,
+       "sto": 18
+      }
+     },
+     {
+      "client": "dub",
+      "ok": true,
+      "seconds": 11.0,
+      "sources": {
+       "origin": 25,
+       "sto": 19,
+       "sgp": 17,
+       "fra": 3
+      }
+     },
+     {
+      "client": "mum",
+      "ok": true,
+      "seconds": 12.2,
+      "sources": {
+       "sgp": 24,
+       "sto": 21,
+       "origin": 19
+      }
+     },
+     {
+      "client": "tok",
+      "ok": true,
+      "seconds": 12.63,
+      "sources": {
+       "sgp": 29,
+       "sto": 19,
+       "origin": 16
+      }
+     }
+    ],
+    [
+     {
+      "client": "msk",
+      "ok": true,
+      "seconds": 10.92,
+      "sources": {
+       "origin": 25,
+       "sgp": 20,
+       "sto": 19
+      }
+     },
+     {
+      "client": "arn",
+      "ok": true,
+      "seconds": 11.07,
+      "sources": {
+       "origin": 23,
+       "sto": 22,
+       "sgp": 17,
+       "fra": 2
+      }
+     },
+     {
+      "client": "dub",
+      "ok": true,
+      "seconds": 11.28,
+      "sources": {
+       "sgp": 22,
+       "origin": 21,
+       "sto": 20,
+       "fra": 1
+      }
+     },
+     {
+      "client": "mum",
+      "ok": true,
+      "seconds": 11.44,
+      "sources": {
+       "sgp": 22,
+       "sto": 20,
+       "origin": 20,
+       "fra": 2
+      }
+     },
+     {
+      "client": "tok",
+      "ok": true,
+      "seconds": 11.47,
+      "sources": {
+       "sto": 27,
+       "origin": 23,
+       "sgp": 14
+      }
+     }
+    ]
+   ]
+  },
+  "failure/nearest": {
+   "summary": {
+    "median_s": 9.04,
+    "p90_s": 9.26,
+    "max_s": 9.41,
+    "failed": 0,
+    "rtt_per_byte_ms": 92.1,
+    "share": {
+     "origin": 0.459,
+     "sto": 0.271,
+     "sgp": 0.265,
+     "fra": 0.005
+    }
+   },
+   "runs": [
+    [
+     {
+      "client": "msk",
+      "ok": true,
+      "seconds": 9.25,
+      "sources": {
+       "sto": 30,
+       "origin": 26,
+       "sgp": 8
+      }
+     },
+     {
+      "client": "arn",
+      "ok": true,
+      "seconds": 8.51,
+      "sources": {
+       "origin": 36,
+       "sto": 21,
+       "sgp": 7
+      }
+     },
+     {
+      "client": "dub",
+      "ok": true,
+      "seconds": 8.75,
+      "sources": {
+       "origin": 40,
+       "sto": 19,
+       "sgp": 4,
+       "fra": 1
+      }
+     },
+     {
+      "client": "mum",
+      "ok": true,
+      "seconds": 9.26,
+      "sources": {
+       "sgp": 38,
+       "origin": 15,
+       "sto": 11
+      }
+     },
+     {
+      "client": "tok",
+      "ok": true,
+      "seconds": 9.14,
+      "sources": {
+       "origin": 29,
+       "sgp": 29,
+       "sto": 6
+      }
+     }
+    ],
+    [
+     {
+      "client": "msk",
+      "ok": true,
+      "seconds": 9.17,
+      "sources": {
+       "origin": 32,
+       "sto": 22,
+       "sgp": 10
+      }
+     },
+     {
+      "client": "arn",
+      "ok": true,
+      "seconds": 9.21,
+      "sources": {
+       "sto": 30,
+       "origin": 27,
+       "sgp": 6,
+       "fra": 1
+      }
+     },
+     {
+      "client": "dub",
+      "ok": true,
+      "seconds": 8.44,
+      "sources": {
+       "origin": 46,
+       "sto": 14,
+       "sgp": 4
+      }
+     },
+     {
+      "client": "mum",
+      "ok": true,
+      "seconds": 9.41,
+      "sources": {
+       "sgp": 36,
+       "origin": 16,
+       "sto": 12
+      }
+     },
+     {
+      "client": "tok",
+      "ok": true,
+      "seconds": 9.37,
+      "sources": {
+       "sgp": 29,
+       "origin": 25,
+       "sto": 10
+      }
+     }
+    ],
+    [
+     {
+      "client": "msk",
+      "ok": true,
+      "seconds": 9.04,
+      "sources": {
+       "origin": 31,
+       "sto": 22,
+       "sgp": 11
+      }
+     },
+     {
+      "client": "arn",
+      "ok": true,
+      "seconds": 8.52,
+      "sources": {
+       "origin": 36,
+       "sto": 21,
+       "sgp": 5,
+       "fra": 2
+      }
+     },
+     {
+      "client": "dub",
+      "ok": true,
+      "seconds": 8.51,
+      "sources": {
+       "origin": 42,
+       "sto": 16,
+       "sgp": 5,
+       "fra": 1
+      }
+     },
+     {
+      "client": "mum",
+      "ok": true,
+      "seconds": 8.95,
+      "sources": {
+       "sgp": 33,
+       "origin": 18,
+       "sto": 13
+      }
+     },
+     {
+      "client": "tok",
+      "ok": true,
+      "seconds": 9.0,
+      "sources": {
+       "sgp": 29,
+       "origin": 22,
+       "sto": 13
+      }
+     }
+    ]
+   ]
+  },
+  "staggered/single": {
+   "summary": {
+    "median_s": 2.9,
+    "p90_s": 3.71,
+    "max_s": 3.92,
+    "failed": 0,
+    "rtt_per_byte_ms": 93.4,
+    "share": {
+     "origin": 0.398,
+     "msk": 0.286,
+     "arn": 0.172,
+     "dub": 0.08,
+     "mum": 0.064
+    }
+   },
+   "runs": [
+    [
+     {
+      "client": "msk",
+      "ok": true,
+      "seconds": 3.73,
+      "sources": {
+       "origin": 64
+      }
+     },
+     {
+      "client": "arn",
+      "ok": true,
+      "seconds": 3.53,
+      "sources": {
+       "msk": 32,
+       "origin": 32
+      }
+     },
+     {
+      "client": "dub",
+      "ok": true,
+      "seconds": 3.02,
+      "sources": {
+       "arn": 26,
+       "msk": 21,
+       "origin": 17
+      }
+     },
+     {
+      "client": "mum",
+      "ok": true,
+      "seconds": 2.78,
+      "sources": {
+       "msk": 23,
+       "arn": 19,
+       "dub": 17,
+       "origin": 5
+      }
+     },
+     {
+      "client": "tok",
+      "ok": true,
+      "seconds": 2.69,
+      "sources": {
+       "mum": 21,
+       "msk": 16,
+       "origin": 10,
+       "arn": 9,
+       "dub": 8
+      }
+     }
+    ],
+    [
+     {
+      "client": "msk",
+      "ok": true,
+      "seconds": 3.92,
+      "sources": {
+       "origin": 64
+      }
+     },
+     {
+      "client": "arn",
+      "ok": true,
+      "seconds": 3.6,
+      "sources": {
+       "msk": 33,
+       "origin": 31
+      }
+     },
+     {
+      "client": "dub",
+      "ok": true,
+      "seconds": 2.58,
+      "sources": {
+       "origin": 23,
+       "arn": 23,
+       "msk": 18
+      }
+     },
+     {
+      "client": "mum",
+      "ok": true,
+      "seconds": 2.9,
+      "sources": {
+       "msk": 24,
+       "arn": 23,
+       "dub": 17
+      }
+     },
+     {
+      "client": "tok",
+      "ok": true,
+      "seconds": 2.68,
+      "sources": {
+       "mum": 19,
+       "msk": 16,
+       "arn": 12,
+       "origin": 9,
+       "dub": 8
+      }
+     }
+    ],
+    [
+     {
+      "client": "msk",
+      "ok": true,
+      "seconds": 3.71,
+      "sources": {
+       "origin": 64
+      }
+     },
+     {
+      "client": "arn",
+      "ok": true,
+      "seconds": 3.62,
+      "sources": {
+       "msk": 33,
+       "origin": 31
+      }
+     },
+     {
+      "client": "dub",
+      "ok": true,
+      "seconds": 2.8,
+      "sources": {
+       "arn": 25,
+       "msk": 21,
+       "origin": 18
+      }
+     },
+     {
+      "client": "mum",
+      "ok": true,
+      "seconds": 2.78,
+      "sources": {
+       "msk": 22,
+       "arn": 19,
+       "dub": 19,
+       "origin": 4
+      }
+     },
+     {
+      "client": "tok",
+      "ok": true,
+      "seconds": 2.65,
+      "sources": {
+       "mum": 21,
+       "msk": 16,
+       "origin": 10,
+       "arn": 9,
+       "dub": 8
+      }
+     }
+    ]
+   ]
+  },
+  "staggered/random": {
+   "summary": {
+    "median_s": 2.63,
+    "p90_s": 2.77,
+    "max_s": 3.07,
+    "failed": 0,
+    "rtt_per_byte_ms": 86.7,
+    "share": {
+     "fra": 0.195,
+     "sgp": 0.185,
+     "sto": 0.168,
+     "origin": 0.165,
+     "msk": 0.124,
+     "arn": 0.091,
+     "dub": 0.051,
+     "mum": 0.022
+    }
+   },
+   "runs": [
+    [
+     {
+      "client": "msk",
+      "ok": true,
+      "seconds": 2.77,
+      "sources": {
+       "sto": 20,
+       "fra": 16,
+       "sgp": 15,
+       "origin": 13
+      }
+     },
+     {
+      "client": "arn",
+      "ok": true,
+      "seconds": 2.63,
+      "sources": {
+       "msk": 21,
+       "origin": 14,
+       "sgp": 12,
+       "fra": 9,
+       "sto": 8
+      }
+     },
+     {
+      "client": "dub",
+      "ok": true,
+      "seconds": 2.27,
+      "sources": {
+       "arn": 13,
+       "msk": 11,
+       "sgp": 11,
+       "sto": 11,
+       "origin": 10,
+       "fra": 8
+      }
+     },
+     {
+      "client": "mum",
+      "ok": true,
+      "seconds": 2.57,
+      "sources": {
+       "dub": 14,
+       "fra": 11,
+       "sto": 9,
+       "arn": 9,
+       "sgp": 8,
+       "origin": 7,
+       "msk": 6
+      }
+     },
+     {
+      "client": "tok",
+      "ok": true,
+      "seconds": 2.77,
+      "sources": {
+       "arn": 11,
+       "sgp": 10,
+       "origin": 8,
+       "fra": 8,
+       "mum": 8,
+       "dub": 7,
+       "msk": 6,
+       "sto": 6
+      }
+     }
+    ],
+    [
+     {
+      "client": "msk",
+      "ok": true,
+      "seconds": 3.07,
+      "sources": {
+       "fra": 22,
+       "sgp": 17,
+       "sto": 16,
+       "origin": 9
+      }
+     },
+     {
+      "client": "arn",
+      "ok": true,
+      "seconds": 2.6,
+      "sources": {
+       "fra": 19,
+       "origin": 15,
+       "msk": 12,
+       "sgp": 12,
+       "sto": 6
+      }
+     },
+     {
+      "client": "dub",
+      "ok": true,
+      "seconds": 2.5,
+      "sources": {
+       "fra": 15,
+       "sto": 11,
+       "msk": 11,
+       "arn": 10,
+       "sgp": 10,
+       "origin": 7
+      }
+     },
+     {
+      "client": "mum",
+      "ok": true,
+      "seconds": 2.46,
+      "sources": {
+       "origin": 16,
+       "sgp": 12,
+       "dub": 11,
+       "sto": 9,
+       "msk": 6,
+       "fra": 5,
+       "arn": 5
+      }
+     },
+     {
+      "client": "tok",
+      "ok": true,
+      "seconds": 2.68,
+      "sources": {
+       "sgp": 14,
+       "sto": 10,
+       "fra": 10,
+       "arn": 7,
+       "origin": 6,
+       "msk": 6,
+       "mum": 6,
+       "dub": 5
+      }
+     }
+    ],
+    [
+     {
+      "client": "msk",
+      "ok": true,
+      "seconds": 2.52,
+      "sources": {
+       "origin": 21,
+       "fra": 17,
+       "sgp": 14,
+       "sto": 12
+      }
+     },
+     {
+      "client": "arn",
+      "ok": true,
+      "seconds": 2.91,
+      "sources": {
+       "fra": 20,
+       "sgp": 15,
+       "sto": 13,
+       "origin": 9,
+       "msk": 7
+      }
+     },
+     {
+      "client": "dub",
+      "ok": true,
+      "seconds": 2.38,
+      "sources": {
+       "fra": 14,
+       "sto": 12,
+       "arn": 11,
+       "msk": 11,
+       "origin": 8,
+       "sgp": 8
+      }
+     },
+     {
+      "client": "mum",
+      "ok": true,
+      "seconds": 2.67,
+      "sources": {
+       "msk": 13,
+       "arn": 13,
+       "sgp": 11,
+       "origin": 10,
+       "dub": 7,
+       "sto": 7,
+       "fra": 3
+      }
+     },
+     {
+      "client": "tok",
+      "ok": true,
+      "seconds": 2.74,
+      "sources": {
+       "sto": 11,
+       "fra": 10,
+       "msk": 9,
+       "sgp": 9,
+       "arn": 8,
+       "mum": 7,
+       "origin": 5,
+       "dub": 5
+      }
+     }
+    ]
+   ]
+  },
+  "staggered/nearest": {
+   "summary": {
+    "median_s": 2.54,
+    "p90_s": 2.86,
+    "max_s": 3.31,
+    "failed": 0,
+    "rtt_per_byte_ms": 57.7,
+    "share": {
+     "sto": 0.263,
+     "fra": 0.235,
+     "msk": 0.184,
+     "sgp": 0.124,
+     "arn": 0.107,
+     "mum": 0.039,
+     "dub": 0.034,
+     "origin": 0.014
+    }
+   },
+   "runs": [
+    [
+     {
+      "client": "msk",
+      "ok": true,
+      "seconds": 3.31,
+      "sources": {
+       "fra": 30,
+       "sto": 29,
+       "origin": 3,
+       "sgp": 2
+      }
+     },
+     {
+      "client": "arn",
+      "ok": true,
+      "seconds": 2.55,
+      "sources": {
+       "sto": 23,
+       "msk": 22,
+       "fra": 19
+      }
+     },
+     {
+      "client": "dub",
+      "ok": true,
+      "seconds": 2.15,
+      "sources": {
+       "sto": 17,
+       "fra": 17,
+       "msk": 15,
+       "arn": 15
+      }
+     },
+     {
+      "client": "mum",
+      "ok": true,
+      "seconds": 2.36,
+      "sources": {
+       "sgp": 17,
+       "msk": 16,
+       "arn": 9,
+       "dub": 8,
+       "sto": 7,
+       "fra": 7
+      }
+     },
+     {
+      "client": "tok",
+      "ok": true,
+      "seconds": 2.51,
+      "sources": {
+       "sgp": 17,
+       "mum": 11,
+       "msk": 9,
+       "arn": 8,
+       "sto": 8,
+       "dub": 6,
+       "fra": 5
+      }
+     }
+    ],
+    [
+     {
+      "client": "msk",
+      "ok": true,
+      "seconds": 3.17,
+      "sources": {
+       "sto": 29,
+       "fra": 27,
+       "sgp": 8
+      }
+     },
+     {
+      "client": "arn",
+      "ok": true,
+      "seconds": 2.54,
+      "sources": {
+       "sto": 23,
+       "msk": 22,
+       "fra": 19
+      }
+     },
+     {
+      "client": "dub",
+      "ok": true,
+      "seconds": 2.46,
+      "sources": {
+       "arn": 21,
+       "sto": 18,
+       "fra": 17,
+       "msk": 8
+      }
+     },
+     {
+      "client": "mum",
+      "ok": true,
+      "seconds": 2.39,
+      "sources": {
+       "sgp": 17,
+       "msk": 16,
+       "sto": 9,
+       "arn": 9,
+       "fra": 9,
+       "dub": 4
+      }
+     },
+     {
+      "client": "tok",
+      "ok": true,
+      "seconds": 2.63,
+      "sources": {
+       "sgp": 18,
+       "mum": 14,
+       "msk": 13,
+       "sto": 9,
+       "arn": 5,
+       "dub": 5
+      }
+     }
+    ],
+    [
+     {
+      "client": "msk",
+      "ok": true,
+      "seconds": 2.86,
+      "sources": {
+       "sto": 26,
+       "fra": 24,
+       "origin": 10,
+       "sgp": 4
+      }
+     },
+     {
+      "client": "arn",
+      "ok": true,
+      "seconds": 2.63,
+      "sources": {
+       "fra": 22,
+       "msk": 22,
+       "sto": 20
+      }
+     },
+     {
+      "client": "dub",
+      "ok": true,
+      "seconds": 2.17,
+      "sources": {
+       "arn": 19,
+       "fra": 18,
+       "sto": 17,
+       "msk": 10
+      }
+     },
+     {
+      "client": "mum",
+      "ok": true,
+      "seconds": 2.35,
+      "sources": {
+       "sgp": 18,
+       "msk": 16,
+       "sto": 9,
+       "arn": 9,
+       "fra": 8,
+       "dub": 4
+      }
+     },
+     {
+      "client": "tok",
+      "ok": true,
+      "seconds": 2.57,
+      "sources": {
+       "sgp": 18,
+       "mum": 12,
+       "sto": 8,
+       "arn": 8,
+       "msk": 8,
+       "dub": 6,
+       "fra": 4
+      }
+     }
+    ]
+   ]
+  }
+ }
+}

@@ -7,7 +7,7 @@ from fastapi import FastAPI
 
 from nearpeer import __version__
 from nearpeer.api import files, peering, status
-from nearpeer.api.wan import WanEmulator
+from nearpeer.api.wan import UplinkLimiter, WanEmulator
 from nearpeer.config import Settings
 from nearpeer.node import Node
 
@@ -33,6 +33,10 @@ def create_app(settings: Settings | None = None, *, node: Node | None = None) ->
     )
     app.state.node = node
 
+    # Добавленный последним middleware стоит снаружи: сначала задержка до
+    # узла, потом уже ответ ползёт через узкий канал.
+    if settings.emulate_uplink_mbps:
+        app.add_middleware(UplinkLimiter, mbps=settings.emulate_uplink_mbps)
     if settings.emulate_wan:
         app.add_middleware(WanEmulator, region=settings.region)
 

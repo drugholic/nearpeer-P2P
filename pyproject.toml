@@ -57,6 +57,7 @@ filterwarnings = ["error"]
 line-length = 110
 target-version = "py311"
 src = ["src", "tests"]
+extend-exclude = ["bench"]  # скрипт эксперимента, не часть пакета
 
 [tool.ruff.lint]
 select = ["E", "W", "F", "I", "UP", "B", "SIM", "ASYNC", "RUF", "PT", "PL"]

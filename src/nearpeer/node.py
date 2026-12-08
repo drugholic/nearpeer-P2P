@@ -14,7 +14,7 @@ from nearpeer.config import Settings
 from nearpeer.content import ContentStore, Manifest
 from nearpeer.content.chunker import Readable
 from nearpeer.content.manifest import MAX_NAME_LENGTH
-from nearpeer.mesh import Peer, PeerTable, Router
+from nearpeer.mesh import Peer, PeerTable, RandomRouter, Router
 from nearpeer.protocol import NODE_HEADER, REGION_HEADER, GossipEnvelope, PeerInfo
 from nearpeer.swarm import FetchReport, Swarm
 from nearpeer.transport import PeerClient, PeerError
@@ -30,7 +30,11 @@ class Node:
         self.settings = settings
         self.store = ContentStore(settings.data_dir)
         self.table = PeerTable(settings.node_id, ttl=settings.peer_ttl)
-        self.router = Router(settings.region)
+        self.router = (
+            RandomRouter(settings.region, seed=settings.routing_seed)
+            if settings.routing == "random"
+            else Router(settings.region)
+        )
 
         self._owns_http = http is None
         self._http = http or httpx.AsyncClient(timeout=settings.request_timeout)

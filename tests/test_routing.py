@@ -1,6 +1,7 @@
 import pytest
 
-from nearpeer.mesh import Peer, Router
+from nearpeer.api.wan import Uplink
+from nearpeer.mesh import Peer, RandomRouter, Router
 from nearpeer.mesh.regions import REGIONS, SAME_REGION_RTT_MS, UNKNOWN_RTT_MS, estimate_rtt_ms
 from nearpeer.protocol import PeerInfo
 
@@ -67,3 +68,26 @@ class TestRouter:
         p.observe_rtt(10)
         p.observe_rtt(110)
         assert p.rtt_ms == pytest.approx(40)
+
+
+class TestRandomRouter:
+    def test_ignores_distance(self) -> None:
+        router = RandomRouter("eu-central", seed=1)
+        peers = [peer("dub", "eu-west"), peer("sgp", "ap-southeast")]
+        firsts = {router.best(peers).node_id for _ in range(50)}  # type: ignore[union-attr]
+        assert firsts == {"dub", "sgp"}
+
+    def test_failed_peers_go_last(self) -> None:
+        router = RandomRouter("eu-central", seed=1)
+        peers = [peer("dub", "eu-west", failures=2), peer("sgp", "ap-southeast")]
+        for _ in range(20):
+            assert router.best(peers).node_id == "sgp"  # type: ignore[union-attr]
+
+
+def test_uplink_shares_one_rate() -> None:
+    now = [0.0]
+    link = Uplink(1000, clock=lambda: now[0])
+    assert link.reserve(500) == pytest.approx(0.5)
+    assert link.reserve(500) == pytest.approx(1.0)  # второй ответ ждёт первого
+    now[0] = 5.0
+    assert link.reserve(100) == pytest.approx(0.1)  # канал простаивал, очереди нет

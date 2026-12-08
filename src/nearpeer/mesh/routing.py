@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import random
 from collections.abc import Iterable
 from dataclasses import dataclass
 
@@ -52,3 +53,20 @@ class Router:
     def best(self, peers: Iterable[Peer]) -> Peer | None:
         ranked = self.rank(peers)
         return ranked[0].peer if ranked else None
+
+
+class RandomRouter(Router):
+    """Базовая линия для экспериментов: про задержку и загрузку не знает ничего.
+
+    Порядок случайный, но пиры с ошибками всё равно уходят в конец, иначе
+    сравнение было бы нечестным: мёртвый узел тормозил бы каждый кусок.
+    """
+
+    def __init__(self, region: str, *, seed: int | None = None) -> None:
+        super().__init__(region)
+        self._rng = random.Random(seed)
+
+    def rank(self, peers: Iterable[Peer]) -> list[Route]:
+        routes = list(map(self.route, peers))
+        self._rng.shuffle(routes)
+        return sorted(routes, key=lambda route: min(route.peer.failures, MAX_FAILURE_STEPS))

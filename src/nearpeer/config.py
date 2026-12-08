@@ -1,6 +1,6 @@
 import secrets
 from pathlib import Path
-from typing import Annotated
+from typing import Annotated, Literal
 
 from pydantic import Field, field_validator
 from pydantic_settings import BaseSettings, NoDecode, SettingsConfigDict
@@ -32,6 +32,11 @@ class Settings(BaseSettings):
     peer_ttl: float = 30.0
 
     emulate_wan: bool = False
+    # Только для экспериментов (bench/): ограничить исходящий канал узла и
+    # сменить способ выбора пира на случайный, чтобы было с чем сравнивать.
+    emulate_uplink_mbps: float | None = Field(default=None, gt=0)
+    routing: Literal["cost", "random"] = "cost"
+    routing_seed: int | None = None
 
     @property
     def advertised_url(self) -> str:

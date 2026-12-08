@@ -20,3 +20,4 @@ htmlcov/
 
 # node storage
 data/
+bench/run.log
