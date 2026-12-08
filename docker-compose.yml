@@ -1,0 +1,58 @@
+# Five nodes on five "continents", all on one machine.
+# NEARPEER_EMULATE_WAN delays mesh traffic by real-world distance,
+# so routing behaves as if the nodes were actually that far apart.
+
+x-node: &node
+  build: .
+  image: nearpeer:dev
+  restart: unless-stopped
+
+x-env: &env
+  NEARPEER_EMULATE_WAN: "true"
+  NEARPEER_BOOTSTRAP: http://fra:7400
+
+services:
+  fra:
+    <<: *node
+    environment:
+      <<: *env
+      NEARPEER_NODE_ID: fra
+      NEARPEER_REGION: eu-central
+      NEARPEER_PUBLIC_URL: http://fra:7400
+    ports: ["7401:7400"]
+
+  dub:
+    <<: *node
+    environment:
+      <<: *env
+      NEARPEER_NODE_ID: dub
+      NEARPEER_REGION: eu-west
+      NEARPEER_PUBLIC_URL: http://dub:7400
+    ports: ["7402:7400"]
+
+  msk:
+    <<: *node
+    environment:
+      <<: *env
+      NEARPEER_NODE_ID: msk
+      NEARPEER_REGION: ru-central
+      NEARPEER_PUBLIC_URL: http://msk:7400
+    ports: ["7403:7400"]
+
+  nyc:
+    <<: *node
+    environment:
+      <<: *env
+      NEARPEER_NODE_ID: nyc
+      NEARPEER_REGION: us-east
+      NEARPEER_PUBLIC_URL: http://nyc:7400
+    ports: ["7404:7400"]
+
+  sgp:
+    <<: *node
+    environment:
+      <<: *env
+      NEARPEER_NODE_ID: sgp
+      NEARPEER_REGION: ap-southeast
+      NEARPEER_PUBLIC_URL: http://sgp:7400
+    ports: ["7405:7400"]

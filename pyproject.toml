@@ -1,0 +1,78 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "nearpeer"
+version = "0.1.0"
+description = "Region-aware peer-to-peer file distribution: every chunk comes from the nearest peer that has it."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "drugholic" }]
+requires-python = ">=3.11"
+keywords = ["p2p", "routing", "gossip", "content-addressing", "fastapi", "asyncio"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Framework :: AsyncIO",
+    "Framework :: FastAPI",
+    "Programming Language :: Python :: 3",
+    "Topic :: System :: Distributed Computing",
+    "Topic :: System :: Networking",
+]
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "httpx>=0.27",
+    "pydantic>=2.7",
+    "pydantic-settings>=2.7",
+    "python-multipart>=0.0.9",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3",
+    "pytest-asyncio>=0.24",
+    "ruff>=0.8",
+    "mypy>=1.13",
+]
+
+[project.urls]
+Homepage = "https://github.com/drugholic/nearpeer-P2P"
+Issues = "https://github.com/drugholic/nearpeer-P2P/issues"
+
+[project.scripts]
+nearpeer = "nearpeer.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/nearpeer"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+filterwarnings = ["error"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "UP", "B", "SIM", "ASYNC", "RUF", "PT", "PL"]
+ignore = [
+    "PLR2004",  # magic numbers are fine in tests and tuning constants
+    "PLR0913",  # explicit constructor arguments read better than config objects here
+    "PLC0415",  # the CLI imports the server stack lazily so client commands start fast
+    "RUF001",   # комментарии и докстринги на русском, кириллица тут нормальная
+    "RUF002",
+    "RUF003",
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["nearpeer", "meshkit"]
+
+[tool.mypy]
+strict = true
+plugins = ["pydantic.mypy"]
+files = ["src"]
